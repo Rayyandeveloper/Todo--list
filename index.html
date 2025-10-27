@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="one">
+    <h2>📝 My To-Do List</h2>
+    <div class="two">
+      <input type="text" id="input" onkeydown="enter()" placeholder="Write a task..." />
+      <br />
+      <button onclick="addTodo()">Add</button>
+      <button onclick="clearAll()">Clear All</button>
+    </div>
+    <ul id="ul"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
